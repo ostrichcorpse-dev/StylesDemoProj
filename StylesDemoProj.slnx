@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="StyleInheritance/StyleInheritance.csproj" />
+  <Project Path="StyleInheritanceCodeBehind/StyleInheritanceCodeBehind.csproj" />
+  <Project Path="StylesDemo/StylesDemo.csproj" />
+  <Project Path="StylesTriggersDemo/StylesTriggersDemo.csproj" />
+  <Project Path="ThemesWPF/ThemesWPF.csproj" />
+</Solution>
